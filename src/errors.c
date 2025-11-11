@@ -3,7 +3,7 @@
 void	ft_log_err(int type)
 {
 	if (type == 1)
-		ft_putstr("Not enough argument! Exiting program.\n");
+		ft_putstr("Not enough arguments! Exiting program.\n");
 	else if (type == 2)
 	{
 		ft_putstr("File type not found!\n");

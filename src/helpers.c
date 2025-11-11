@@ -49,3 +49,7 @@ int	ft_strlen(char *s)
 		len++;
 	return (len);
 }
+
+char	**ft_str_split(char *buffer)
+{
+}
