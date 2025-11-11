@@ -1,12 +1,13 @@
-EXEC = lang
+EXEC = rylang
 
 SRC_DIR = src
 OBJ_DIR = build
 H_DIR = includes
 
-SOURCE_FILES = helper.c \
+SOURCE_FILES = helpers.c \
 	       compile.c \
 	       file_operations.c \
+	       errors.c \
 	       main.c  
 
 OBJ_FILES = $(SOURCE_FILES:%.c=$(OBJ_DIR)/%.o)
